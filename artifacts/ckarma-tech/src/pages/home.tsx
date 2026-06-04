@@ -71,7 +71,16 @@ export default function Home() {
       <header className="fixed top-0 left-0 right-0 z-[1000] bg-white border-b border-border shadow-sm">
         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
           <a href="#" className="flex-shrink-0">
-            <img src="/logo.png" alt="Ckarma Tech Logo" className="h-14 w-auto" />
+            <img
+              src="/logo-nobg.png"
+              alt="Ckarma Tech Logo"
+              style={{
+                height: "56px",
+                width: "auto",
+                objectFit: "fill",
+                objectViewBox: "inset(33% 6% 41% 8%)",
+              }}
+            />
           </a>
           
           <nav className="hidden md:flex items-center gap-8">
@@ -597,7 +606,7 @@ export default function Home() {
           
           <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-slate-500 text-sm">
-              © 2025 Ckarma Tech. All rights reserved.
+              © 2026 Ckarma Tech. All rights reserved.
             </p>
           </div>
         </div>
