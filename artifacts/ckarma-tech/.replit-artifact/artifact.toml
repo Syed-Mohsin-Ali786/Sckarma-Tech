@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Ckarma Tech"
+version = "1.0.0"
+id = "artifacts/ckarma-tech"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24644
+
+[services.development]
+run = "pnpm --filter @workspace/ckarma-tech run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/ckarma-tech", "run", "build" ]
+publicDir = "artifacts/ckarma-tech/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24644"
+BASE_PATH = "/"

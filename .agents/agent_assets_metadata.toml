@@ -1,0 +1,38 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "TNDMEXiEhRNboRSdSXnVL"
+uri = "file://artifacts/ckarma-tech/public/images/project-1.png"
+type = "image"
+title = "Dashboard UI screenshot"
+
+[[generated]]
+id = "vcxxQQehky5YKeQphCbDQ"
+uri = "file://artifacts/ckarma-tech/public/images/project-2.png"
+type = "image"
+title = "Food delivery app UI"
+
+[[generated]]
+id = "IxtjO99PcVCWG2_50R6lp"
+uri = "file://artifacts/ckarma-tech/public/images/team-1.png"
+type = "image"
+title = "Tech startup founders"
+
+[[generated]]
+id = "hhxIeFyM3Hcg2ei7zyFRr"
+uri = "file://artifacts/ckarma-tech/public/images/team-2.png"
+type = "image"
+title = "Software engineering team"
+
+[[generated]]
+id = "VLO9YipAJAmhJGnxgySts"
+uri = "file://artifacts/ckarma-tech/public/images/team-3.png"
+type = "image"
+title = "Team brainstorming"
+
+[[generated]]
+id = "MctB5bQD53SUbuGMqvGfC"
+uri = "file://artifacts/ckarma-tech/public/images/team-4.png"
+type = "image"
+title = "Business meeting"
