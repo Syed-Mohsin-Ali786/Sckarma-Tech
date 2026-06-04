@@ -71,7 +71,7 @@ export default function Home() {
       <header className="fixed top-0 left-0 right-0 z-[1000] bg-white border-b border-border shadow-sm">
         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
           <a href="#" className="flex-shrink-0">
-            <img src="/logo.png" alt="Ckarma Tech Logo" className="h-10 w-auto" />
+            <img src="/logo.png" alt="Ckarma Tech Logo" className="h-14 w-auto" />
           </a>
           
           <nav className="hidden md:flex items-center gap-8">
@@ -337,33 +337,64 @@ export default function Home() {
 
       {/* 6. Company Photo Grid */}
       <section id="team" className="py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Meet Our Team</h2>
-            <p className="text-body max-w-2xl mx-auto">Driven by passion, guided by expertise.</p>
+        <div className="max-w-5xl mx-auto px-6">
+          <div className="text-center mb-14">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">Meet Our Co-Founders</h2>
+            <p className="text-body max-w-2xl mx-auto">The minds behind Ckarma Tech — GenAI specialists and builders at heart.</p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="flex flex-col sm:flex-row flex-wrap justify-center items-center gap-8">
             {[
-              "/images/team-1.png",
-              "/images/team-2.png",
-              "/images/team-3.png",
-              "/images/team-4.png"
-            ].map((src, i) => (
-              <motion.div 
+              {
+                name: "Musharaf Hussain",
+                role: "GenAI Expert & Project Manager",
+                photo: "/founder1.jpg",
+                portfolio: "#",
+              },
+              {
+                name: "Syed Mohsin Ali",
+                role: "GenAI Expert & Full Stack Developer",
+                photo: "/founder2.jpg",
+                portfolio: "#",
+              },
+              {
+                name: "Qamar Abbas",
+                role: "GenAI Expert & Project Manager",
+                photo: "/founder3.jpg",
+                portfolio: "#",
+              },
+              {
+                name: "Muhammad Asadullah Ghalib",
+                role: "GenAI Expert & Full Stack Developer",
+                photo: "/founder4.jpg",
+                portfolio: "#",
+              },
+            ].map((founder, i) => (
+              <motion.a
                 key={i}
-                initial={{ opacity: 0, scale: 0.95 }}
-                whileInView={{ opacity: 1, scale: 1 }}
+                href={founder.portfolio}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid={`card-founder-${i}`}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.1 }}
-                className="overflow-hidden rounded-xl bg-secondary group"
+                className="flex flex-col items-center text-center group cursor-pointer w-[160px] shrink-0"
               >
-                <img 
-                  src={src} 
-                  alt={`Team photo ${i + 1}`} 
-                  className="w-full h-64 md:h-80 object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
-                />
-              </motion.div>
+                <div className="w-[130px] h-[130px] rounded-full overflow-hidden border-2 border-border shadow-md group-hover:border-primary group-hover:shadow-lg transition-all duration-300 mb-4">
+                  <img
+                    src={founder.photo}
+                    alt={founder.name}
+                    loading="lazy"
+                    className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-400"
+                  />
+                </div>
+                <h3 className="text-[15px] font-bold text-foreground leading-tight mb-1 group-hover:text-primary transition-colors duration-200">
+                  {founder.name}
+                </h3>
+                <p className="text-[12px] text-body leading-snug">{founder.role}</p>
+              </motion.a>
             ))}
           </div>
         </div>

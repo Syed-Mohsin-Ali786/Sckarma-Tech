@@ -1,0 +1,41 @@
+Act as an expert Senior Front-End Engineer and UI/UX Designer. I need you to build a premium, highly responsive single-page website for "Sckarma Tech" using HTML, Tailwind CSS, and JavaScript (or React/Next.js). 
+
+Please build the site exactly according to the strict layout, color palette, and technical rules detailed in the provided architectural specification document, while explicitly incorporating these precise layout tuning requirements:
+
+1. Brand Navigation Header & Logo Tuning:
+   - Ensure the Sckarma Tech typographic/icon logo in the header layout is sized slightly larger than standard configurations to guarantee immediate visual visibility and premium branding impact for visiting clients.
+
+2. Co-Founders Portfolio Showcase (#team) Sizing & Layout Constraints:
+   - Restrict the co-founder portrait frames to a small, compact, elegant, and adjustable layout dimension metric (explicitly capping them between 120px and 150px maximum dimension constraints). 
+   - Ensure that on mobile, these small profile cards gracefully fold into a neat, centered vertical stack layout.
+   - When a user clicks on any co-founder's card structure, it must smoothly execute an anchor routing action to open an external custom portfolio link in a brand-new tab.
+
+3. Co-Founders Sequential Data & Bio Mapping:
+   Please map and render the co-founders sequentially in the exact horizontal row order provided below, creating a dedicated card component for each containing their name, title, and clear subtitle hierarchy:
+
+   * Card 1: 
+     - Name: Musharaf Hussain
+     - Role/Bio: GenAI Expert & Project Manager
+     - Portfolio Target link: Place a dummy URL placeholder (e.g., "#portfolio-musharaf")
+
+   * Card 2:
+     - Name: Syed Mohsin Ali
+     - Role/Bio: GenAI Expert & Full Stack Developer
+     - Portfolio Target link: Place a dummy URL placeholder (e.g., "#portfolio-mohsin")
+
+   * Card 3:
+     - Name: Qamar Abbas
+     - Role/Bio: GenAI Expert & Project Manager
+     - Portfolio Target link: Place a dummy URL placeholder (e.g., "#portfolio-qamar")
+
+   * Card 4:
+     - Name: Muhammad Asadullah Ghalib
+     - Role/Bio: GenAI Expert & Full Stack Developer
+     - Portfolio Target link: Place a dummy URL placeholder (e.g., "#portfolio-asadullah")
+
+4. Core Technical Architecture & Form Rules:
+   - Wire up the contact section explicitly using the corporate details: sckarmatech@gmail.com, 03478094332, and 03183650531.
+   - Implement the Inline Success Alert mechanism upon form submission, ensuring the form components cleanly fade out and display the confirmation message inline without refreshing the browser tab window.
+   - Ensure smooth scrolling behavior is applied across all navigation links across the page structure.
+
+Please generate the complete, production-ready, clean front-end application code blocks now.
