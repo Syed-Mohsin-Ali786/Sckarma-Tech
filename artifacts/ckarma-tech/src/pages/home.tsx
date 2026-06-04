@@ -79,6 +79,7 @@ export default function Home() {
                 width: "auto",
                 objectFit: "fill",
                 objectViewBox: "inset(33% 6% 41% 8%)",
+                filter: "drop-shadow(0 1px 2px rgba(10,25,47,0.65)) drop-shadow(0 0 6px rgba(10,25,47,0.35))",
               }}
             />
           </a>
@@ -606,7 +607,7 @@ export default function Home() {
           
           <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-slate-500 text-sm">
-              © 2026 Ckarma Tech. All rights reserved.
+              © 2026 Sckarma Tech. All rights reserved.
             </p>
           </div>
         </div>
