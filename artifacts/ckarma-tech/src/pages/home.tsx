@@ -73,7 +73,7 @@ export default function Home() {
           <a href="#" className="flex-shrink-0">
             <img
               src="/logo-nobg.png"
-              alt="Ckarma Tech Logo"
+              alt="Sckarma Tech Logo"
               style={{
                 height: "56px",
                 width: "auto",
@@ -350,7 +350,7 @@ export default function Home() {
         <div className="max-w-5xl mx-auto px-6">
           <div className="text-center mb-14">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Meet Our Co-Founders</h2>
-            <p className="text-body max-w-2xl mx-auto">The minds behind Ckarma Tech — GenAI specialists and builders at heart.</p>
+            <p className="text-body max-w-2xl mx-auto">The minds behind Sckarma Tech — GenAI specialists and builders at heart.</p>
           </div>
 
           <div className="flex flex-col sm:flex-row flex-wrap justify-center items-center gap-8">
@@ -420,7 +420,7 @@ export default function Home() {
           <Accordion type="single" collapsible className="w-full bg-white rounded-xl shadow-sm border border-border p-2">
             {[
               {
-                q: "What services does Ckarma Tech offer?",
+                q: "What services does Sckarma Tech offer?",
                 a: "Web development, mobile app development, UI/UX design, and graphic design services."
               },
               {
@@ -574,7 +574,7 @@ export default function Home() {
             <div>
               <img 
                 src="/logo.png" 
-                alt="Ckarma Tech Logo" 
+                alt="Sckarma Tech Logo" 
                 className="h-12 w-auto mb-6" 
                 style={{ filter: "brightness(0) invert(1)" }} 
               />
