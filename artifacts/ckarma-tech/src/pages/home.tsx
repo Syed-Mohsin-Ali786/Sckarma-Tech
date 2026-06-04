@@ -70,18 +70,32 @@ export default function Home() {
       {/* 1. Sticky Navigation */}
       <header className="fixed top-0 left-0 right-0 z-[1000] bg-white border-b border-border shadow-sm">
         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-          <a href="#" className="flex-shrink-0">
-            <img
-              src="/logo-nobg.png"
-              alt="Sckarma Tech Logo"
+          <a href="#" className="flex-shrink-0 flex items-center gap-3">
+            {/* S-icon: crops just the icon mark from logo-nobg.png using background-image */}
+            <div
+              aria-hidden="true"
               style={{
-                height: "56px",
-                width: "auto",
-                objectFit: "fill",
-                objectViewBox: "inset(33% 6% 41% 8%)",
-                filter: "drop-shadow(0 1px 2px rgba(10,25,47,0.65)) drop-shadow(0 0 6px rgba(10,25,47,0.35))",
+                width: "48px",
+                height: "40px",
+                backgroundImage: "url('/logo-nobg.png')",
+                backgroundSize: "190px 190px",
+                backgroundPosition: "-21px -68px",
+                backgroundRepeat: "no-repeat",
+                flexShrink: 0,
               }}
             />
+            <span
+              style={{
+                fontFamily: "'Plus Jakarta Sans', sans-serif",
+                fontWeight: 800,
+                fontSize: "20px",
+                letterSpacing: "-0.3px",
+                color: "#0A192F",
+                whiteSpace: "nowrap",
+              }}
+            >
+              Sckarma<span style={{ color: "#0066FF" }}>Tech</span>
+            </span>
           </a>
           
           <nav className="hidden md:flex items-center gap-8">
