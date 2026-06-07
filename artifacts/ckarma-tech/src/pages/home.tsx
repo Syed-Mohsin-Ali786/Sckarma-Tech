@@ -1,10 +1,11 @@
 import React, { useState } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { Link } from "wouter";
-import { Menu, X, Monitor, Smartphone, PenTool, Layout, CheckCircle, ArrowRight, Github, Twitter, Linkedin, Instagram } from "lucide-react";
+import { Menu, X, Monitor, Smartphone, PenTool, Layout, CheckCircle, ArrowRight } from "lucide-react";
 import { 
   SiHtml5, SiTailwindcss, SiJavascript, SiReact, SiNextdotjs, 
-  SiNodedotjs, SiExpress, SiMongodb, SiPostgresql 
+  SiNodedotjs, SiExpress, SiMongodb, SiPostgresql,
+  SiLinkedin, SiGithub, SiInstagram, SiTiktok, SiFacebook, SiWhatsapp
 } from "react-icons/si";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -75,27 +76,15 @@ export default function Home() {
             <div
               aria-hidden="true"
               style={{
-                width: "48px",
-                height: "40px",
-                backgroundImage: "url('/logo-nobg.png')",
-                backgroundSize: "190px 190px",
-                backgroundPosition: "-21px -68px",
+                width: "176px",
+                height: "48px",
+                backgroundImage: "url('/logo-new-nobg.png')",
+                backgroundSize: "212px 212px",
+                backgroundPosition: "-19px -82px",
                 backgroundRepeat: "no-repeat",
                 flexShrink: 0,
               }}
             />
-            <span
-              style={{
-                fontFamily: "'Plus Jakarta Sans', sans-serif",
-                fontWeight: 800,
-                fontSize: "20px",
-                letterSpacing: "-0.3px",
-                color: "#0A192F",
-                whiteSpace: "nowrap",
-              }}
-            >
-              Sckarma<span style={{ color: "#0066FF" }}>Tech</span>
-            </span>
           </a>
           
           <nav className="hidden md:flex items-center gap-8">
@@ -333,7 +322,7 @@ export default function Home() {
                 viewport={{ once: true }}
               >
                 <div className="rounded-2xl overflow-hidden shadow-2xl border border-border bg-white flex justify-center py-8">
-                  <img src="/images/project-2.png" alt="SwiftEats Mobile App" className="h-[500px] w-auto object-cover rounded-xl shadow-md border border-border" />
+                  <img src="/mobile-app.png" alt="SwiftEats Mobile App" className="h-[500px] w-auto object-cover rounded-xl shadow-md border border-border" />
                 </div>
               </motion.div>
               <motion.div 
@@ -352,6 +341,38 @@ export default function Home() {
                 </div>
                 <p className="text-body text-lg leading-relaxed">
                   Engineered a cross-platform food delivery app with live order tracking and seamless payment integration.
+                </p>
+              </motion.div>
+            </div>
+
+            {/* Project 3 — School Portal */}
+            <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+              <motion.div
+                className="w-full lg:w-1/2"
+                initial={{ opacity: 0, x: -30 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true }}
+              >
+                <div className="rounded-2xl overflow-hidden shadow-2xl border border-border bg-white">
+                  <img src="/school-portal.webp" alt="School Management Portal" className="w-full h-auto object-cover aspect-video" />
+                </div>
+              </motion.div>
+              <motion.div
+                className="w-full lg:w-1/2 space-y-6"
+                initial={{ opacity: 0, x: 30 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true }}
+              >
+                <div className="inline-flex items-center px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-semibold">
+                  School Management System
+                </div>
+                <h3 className="text-3xl font-bold">EduPortal</h3>
+                <div className="flex items-start gap-3 text-lg font-medium text-foreground bg-white p-4 rounded-xl shadow-sm border border-border">
+                  <CheckCircle className="w-6 h-6 text-green-500 shrink-0" />
+                  <p>Deployed for 500+ students — managing academics end-to-end</p>
+                </div>
+                <p className="text-body text-lg leading-relaxed">
+                  Built a fully-featured school management portal with student registration, course management, attendance tracking, grade reporting, fee collection, and a parent communication dashboard — all in one streamlined platform.
                 </p>
               </motion.div>
             </div>
@@ -497,9 +518,16 @@ export default function Home() {
 
               <div>
                 <p className="text-sm font-semibold text-foreground uppercase tracking-wider mb-4">Follow Us</p>
-                <div className="flex gap-4">
-                  {[Linkedin, Github, Twitter, Instagram].map((Icon, i) => (
-                    <a key={i} href="#" className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-foreground hover:bg-primary hover:text-white transition-colors">
+                <div className="flex gap-3 flex-wrap">
+                  {[
+                    { Icon: SiGithub,    href: "https://github.com/Syed-Mohsin-Ali786/Sckarma-Tech", label: "GitHub" },
+                    { Icon: SiInstagram, href: "https://www.instagram.com/reel/DZNw_-rtODz/?igsh=ejJkZ2FoMTdoOW1s", label: "Instagram" },
+                    { Icon: SiTiktok,    href: "https://vm.tiktok.com/ZS92Vkq3eexUT-jkT5p/", label: "TikTok" },
+                    { Icon: SiFacebook,  href: "https://www.facebook.com/share/v/1HkGfte3CC/", label: "Facebook" },
+                    { Icon: SiWhatsapp,  href: "https://wa.me/923478094332", label: "WhatsApp" },
+                  ].map(({ Icon, href, label }) => (
+                    <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={label}
+                      className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-foreground hover:bg-primary hover:text-white transition-colors">
                       <Icon size={20} />
                     </a>
                   ))}
@@ -586,11 +614,17 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8 mb-16">
             <div>
-              <img 
-                src="/logo.png" 
-                alt="Sckarma Tech Logo" 
-                className="h-12 w-auto mb-6" 
-                style={{ filter: "brightness(0) invert(1)" }} 
+              <div
+                aria-label="Sckarma Tech"
+                style={{
+                  width: "176px",
+                  height: "48px",
+                  backgroundImage: "url('/logo-new-nobg.png')",
+                  backgroundSize: "212px 212px",
+                  backgroundPosition: "-19px -82px",
+                  backgroundRepeat: "no-repeat",
+                  marginBottom: "24px",
+                }}
               />
               <p className="text-slate-400 max-w-xs">
                 Building Software That Scales. Precision engineering for ambitious businesses.
@@ -609,9 +643,16 @@ export default function Home() {
 
             <div>
               <h4 className="font-semibold text-lg mb-6">Connect</h4>
-              <div className="flex gap-4">
-                {[Linkedin, Github, Twitter, Instagram].map((Icon, i) => (
-                  <a key={i} href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-colors">
+              <div className="flex gap-3 flex-wrap">
+                {[
+                  { Icon: SiGithub,    href: "https://github.com/Syed-Mohsin-Ali786/Sckarma-Tech", label: "GitHub" },
+                  { Icon: SiInstagram, href: "https://www.instagram.com/reel/DZNw_-rtODz/?igsh=ejJkZ2FoMTdoOW1s", label: "Instagram" },
+                  { Icon: SiTiktok,    href: "https://vm.tiktok.com/ZS92Vkq3eexUT-jkT5p/", label: "TikTok" },
+                  { Icon: SiFacebook,  href: "https://www.facebook.com/share/v/1HkGfte3CC/", label: "Facebook" },
+                  { Icon: SiWhatsapp,  href: "https://wa.me/923478094332", label: "WhatsApp" },
+                ].map(({ Icon, href, label }) => (
+                  <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={label}
+                    className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-colors">
                     <Icon size={20} />
                   </a>
                 ))}
@@ -626,6 +667,38 @@ export default function Home() {
           </div>
         </div>
       </footer>
+      {/* WhatsApp Floating Button */}
+      <a
+        href="https://wa.me/923478094332"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat on WhatsApp"
+        style={{
+          position: "fixed",
+          bottom: "28px",
+          right: "28px",
+          zIndex: 9999,
+          width: "60px",
+          height: "60px",
+          borderRadius: "50%",
+          backgroundColor: "#25D366",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          boxShadow: "0 4px 20px rgba(37,211,102,0.5)",
+          transition: "transform 0.2s, box-shadow 0.2s",
+        }}
+        onMouseEnter={e => {
+          (e.currentTarget as HTMLAnchorElement).style.transform = "scale(1.1)";
+          (e.currentTarget as HTMLAnchorElement).style.boxShadow = "0 6px 24px rgba(37,211,102,0.7)";
+        }}
+        onMouseLeave={e => {
+          (e.currentTarget as HTMLAnchorElement).style.transform = "scale(1)";
+          (e.currentTarget as HTMLAnchorElement).style.boxShadow = "0 4px 20px rgba(37,211,102,0.5)";
+        }}
+      >
+        <SiWhatsapp size={30} color="white" />
+      </a>
     </div>
   );
 }
